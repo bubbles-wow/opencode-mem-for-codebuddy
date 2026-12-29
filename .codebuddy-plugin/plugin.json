@@ -1,0 +1,11 @@
+{
+  "name": "opencode-mem-bridge",
+  "version": "3.0.5",
+  "description": "Share an opencode-mem 3.x memory database with CodeBuddy over the local /api/v2 HTTP API",
+  "author": {
+    "name": "opencode-mem"
+  },
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "hooks": "./hooks/hooks.json"
+}

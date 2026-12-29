@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "opencode-mem": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${CODEBUDDY_PLUGIN_ROOT}/scripts/memory-mcp.mjs"]
+    }
+  }
+}
